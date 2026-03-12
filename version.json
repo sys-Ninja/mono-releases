@@ -2,6 +2,6 @@
   "latest_version": 3,
   "version_name": "2.1",
   "download_url": "https://github.com/sys-Ninja/mono-releases/releases/latest/download/mono.apk",
-  "force_update": false,
+  "force_update": true,
   "release_notes": "Fixed time display format (12-hour with AM/PM) and improved backup system"
 }
